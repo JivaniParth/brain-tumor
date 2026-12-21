@@ -1,0 +1,275 @@
+{
+  "slice_id_contiguous_ranges_by_class": {
+    "meningioma": [
+      "1-58 (58)",
+      "60-208 (149)",
+      "211-708 (498)",
+      "3030-3030 (1)",
+      "3063-3064 (2)"
+    ],
+    "glioma": [
+      "209-210 (2)",
+      "715-917 (203)",
+      "1841-3029 (1189)",
+      "3031-3062 (32)"
+    ],
+    "pituitary": [
+      "59-59 (1)",
+      "709-714 (6)",
+      "918-1840 (923)"
+    ]
+  },
+  "archive_zip_breakdown": {
+    "1-766": {
+      "total": 766,
+      "classes": {
+        "meningioma": 705,
+        "glioma": 54,
+        "pituitary": 7
+      },
+      "patients": 89,
+      "mr_prefixed_slices": 0
+    },
+    "767-1532": {
+      "total": 766,
+      "classes": {
+        "pituitary": 615,
+        "glioma": 151
+      },
+      "patients": 83,
+      "mr_prefixed_slices": 0
+    },
+    "1533-2298": {
+      "total": 766,
+      "classes": {
+        "glioma": 458,
+        "pituitary": 308
+      },
+      "patients": 94,
+      "mr_prefixed_slices": 458
+    },
+    "2299-3064": {
+      "total": 766,
+      "classes": {
+        "glioma": 763,
+        "meningioma": 3
+      },
+      "patients": 69,
+      "mr_prefixed_slices": 763
+    }
+  },
+  "patient_id_cohorts": {
+    "MR_prefixed": {
+      "slices": 1221,
+      "patients": 67,
+      "classes_slices": {
+        "glioma": 1221
+      },
+      "classes_patients": {
+        "glioma": 67
+      },
+      "img_max_median": 4760.0,
+      "img_max_mean": 5134.339066339066,
+      "img_max_min": 1529.0,
+      "img_max_max": 12728.0,
+      "resolutions": {
+        "512x512": 1221
+      }
+    },
+    "Numeric": {
+      "slices": 1843,
+      "patients": 166,
+      "classes_slices": {
+        "pituitary": 930,
+        "meningioma": 708,
+        "glioma": 205
+      },
+      "classes_patients": {
+        "glioma": 22,
+        "meningioma": 82,
+        "pituitary": 62
+      },
+      "img_max_median": 2319.0,
+      "img_max_mean": 2234.5946825827455,
+      "img_max_min": 238.0,
+      "img_max_max": 7315.0,
+      "resolutions": {
+        "512x512": 1828,
+        "256x256": 15
+      }
+    }
+  },
+  "global_morphology": {
+    "multi_component_masks": 35,
+    "masks_with_holes": 27,
+    "masks_touching_edge": 0,
+    "single_slice_patients": 7,
+    "bg_zero_pct_mean": 14.530300035800385,
+    "bg_zero_pct_min": 1.1859893798828125,
+    "bg_zero_pct_max": 34.728240966796875,
+    "border_vertices_min": 5,
+    "border_vertices_median": 20.0,
+    "border_vertices_max": 67
+  },
+  "per_category": {
+    "meningioma": {
+      "slices": 708,
+      "patients": 82,
+      "single_slice_patients": 6,
+      "slice_count_stats": {
+        "min": 1,
+        "p25": 3.25,
+        "median": 6.5,
+        "mean": 8.634146341463415,
+        "p75": 14.5,
+        "max": 21
+      },
+      "mask_coverage_pct": {
+        "min": 0.0973,
+        "p25": 0.87005,
+        "median": 1.5209,
+        "mean": 1.7756214689265537,
+        "p75": 2.375625,
+        "max": 5.806
+      },
+      "area_mm2_512": {
+        "min": 61.2255,
+        "median": 957.2786999999998,
+        "mean": 1117.5891970338982,
+        "max": 3654.3219999999997
+      },
+      "tumor_to_brain_contrast": {
+        "p10": 2.069718778490537,
+        "median": 2.4943072650613587,
+        "mean": 2.6244957208223396,
+        "p90": 3.329345025401465
+      },
+      "multi_component_masks": 1,
+      "max_components": 2,
+      "masks_with_holes": 1,
+      "masks_touching_edge": 0,
+      "border_vertices": {
+        "min": 5,
+        "median": 25.0,
+        "mean": 27.161016949152543,
+        "max": 65
+      },
+      "border_iou": {
+        "min": 0.865385,
+        "median": 0.969566,
+        "mean": 0.9661504435028248,
+        "max": 0.985844
+      },
+      "centroid_x_mean": 0.5155376972198107,
+      "centroid_x_std": 0.11700093953835743,
+      "centroid_y_mean": 0.43598545644706643,
+      "centroid_y_std": 0.14196030215594013
+    },
+    "glioma": {
+      "slices": 1426,
+      "patients": 89,
+      "single_slice_patients": 0,
+      "slice_count_stats": {
+        "min": 2,
+        "p25": 9.0,
+        "median": 17.0,
+        "mean": 16.02247191011236,
+        "p75": 22.0,
+        "max": 38
+      },
+      "mask_coverage_pct": {
+        "min": 0.111,
+        "p25": 1.0110999999999999,
+        "median": 1.83585,
+        "mean": 2.2043461430575038,
+        "p75": 3.0230249999999996,
+        "max": 9.7126
+      },
+      "area_mm2_512": {
+        "min": 69.86909999999999,
+        "median": 1155.4812499999998,
+        "mean": 1387.4323300841515,
+        "max": 6113.1861
+      },
+      "tumor_to_brain_contrast": {
+        "p10": 1.105451108361548,
+        "median": 1.5411569333256758,
+        "mean": 1.6394766183422356,
+        "p90": 2.277703465951787
+      },
+      "multi_component_masks": 20,
+      "max_components": 3,
+      "masks_with_holes": 13,
+      "masks_touching_edge": 0,
+      "border_vertices": {
+        "min": 6,
+        "median": 19.0,
+        "mean": 20.769985974754558,
+        "max": 67
+      },
+      "border_iou": {
+        "min": 0.871951,
+        "median": 0.9710030000000001,
+        "mean": 0.9662437692847127,
+        "max": 0.987954
+      },
+      "centroid_x_mean": 0.5143427368333466,
+      "centroid_x_std": 0.11240361917013406,
+      "centroid_y_mean": 0.42972565027330517,
+      "centroid_y_std": 0.10687029605639226
+    },
+    "pituitary": {
+      "slices": 930,
+      "patients": 62,
+      "single_slice_patients": 1,
+      "slice_count_stats": {
+        "min": 1,
+        "p25": 12.0,
+        "median": 15.0,
+        "mean": 15.0,
+        "p75": 18.0,
+        "max": 25
+      },
+      "mask_coverage_pct": {
+        "min": 0.1156,
+        "p25": 0.4202,
+        "median": 0.666,
+        "mean": 0.8363390322580645,
+        "p75": 1.064925,
+        "max": 4.4571
+      },
+      "area_mm2_512": {
+        "min": 72.7503,
+        "median": 422.3359,
+        "mean": 525.7410659016392,
+        "max": 2805.3284
+      },
+      "tumor_to_brain_contrast": {
+        "p10": 1.5109455506328655,
+        "median": 1.9386404386232998,
+        "mean": 1.93836085438718,
+        "p90": 2.346286034843058
+      },
+      "multi_component_masks": 14,
+      "max_components": 3,
+      "masks_with_holes": 13,
+      "masks_touching_edge": 0,
+      "border_vertices": {
+        "min": 7,
+        "median": 17.0,
+        "mean": 18.495698924731183,
+        "max": 54
+      },
+      "border_iou": {
+        "min": 0.849057,
+        "median": 0.954249,
+        "mean": 0.9507099494623656,
+        "max": 0.981001
+      },
+      "centroid_x_mean": 0.4668703663038375,
+      "centroid_x_std": 0.04167189313025966,
+      "centroid_y_mean": 0.5030815084868512,
+      "centroid_y_std": 0.07737854438927318
+    }
+  }
+}

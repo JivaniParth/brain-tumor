@@ -1,0 +1,109 @@
+{
+  "seed": 42,
+  "target_size": 256,
+  "split_ratios_target": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "stratification_key": "tumor_type + pid_cohort (Numeric vs MR_prefixed)",
+  "patient_overlap_checks": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "reproducibility_same_seed_max_abs_diff": 0.0,
+  "pid_108931_256x256_split": "train",
+  "splits": {
+    "train": {
+      "patients": 163,
+      "patient_pct": 69.96,
+      "slices": 2140,
+      "slice_pct": 69.84,
+      "classes_slices": {
+        "meningioma": 478,
+        "glioma": 1027,
+        "pituitary": 635
+      },
+      "classes_patients": {
+        "meningioma": 57,
+        "glioma": 63,
+        "pituitary": 43
+      },
+      "cohorts_patients": {
+        "Numeric": 116,
+        "MR_prefixed": 47
+      },
+      "cohorts_slices": {
+        "Numeric": 1250,
+        "MR_prefixed": 890
+      },
+      "empty_resized_masks": 0
+    },
+    "val": {
+      "patients": 35,
+      "patient_pct": 15.02,
+      "slices": 464,
+      "slice_pct": 15.14,
+      "classes_slices": {
+        "meningioma": 115,
+        "glioma": 191,
+        "pituitary": 158
+      },
+      "classes_patients": {
+        "meningioma": 12,
+        "glioma": 13,
+        "pituitary": 10
+      },
+      "cohorts_patients": {
+        "Numeric": 25,
+        "MR_prefixed": 10
+      },
+      "cohorts_slices": {
+        "Numeric": 297,
+        "MR_prefixed": 167
+      },
+      "empty_resized_masks": 0
+    },
+    "test": {
+      "patients": 35,
+      "patient_pct": 15.02,
+      "slices": 460,
+      "slice_pct": 15.01,
+      "classes_slices": {
+        "meningioma": 115,
+        "glioma": 208,
+        "pituitary": 137
+      },
+      "classes_patients": {
+        "meningioma": 13,
+        "glioma": 13,
+        "pituitary": 9
+      },
+      "cohorts_patients": {
+        "Numeric": 25,
+        "MR_prefixed": 10
+      },
+      "cohorts_slices": {
+        "Numeric": 296,
+        "MR_prefixed": 164
+      },
+      "empty_resized_masks": 0
+    }
+  },
+  "normalization_stats_path": "artifacts/normalization_stats.json",
+  "post_normalization_sampled_diagnostics": {
+    "train": {
+      "fg_mean": 0.0205,
+      "fg_std": 1.0011
+    },
+    "val": {
+      "fg_mean": -0.0021,
+      "fg_std": 0.9863
+    },
+    "test": {
+      "fg_mean": -0.0401,
+      "fg_std": 0.9905
+    }
+  }
+}

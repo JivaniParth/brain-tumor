@@ -1,0 +1,81 @@
+{
+  "dataset_name": "Cheng et al. Brain Tumor Dataset (Figshare)",
+  "doi": "10.6084/m9.figshare.1512427.v8",
+  "source_url": "https://figshare.com/articles/dataset/brain_tumor_dataset/1512427",
+  "total_mat_files": 3064,
+  "expected_mat_files": 3064,
+  "usable_slices": 3064,
+  "excluded_slices": 0,
+  "flagged_slices": 15,
+  "total_patients": 233,
+  "patients_with_multiple_classes": [],
+  "patients_across_multiple_cv_folds": [],
+  "duplicate_image_groups": [],
+  "duplicate_mask_groups": [],
+  "resolution_distribution": {
+    "512x512": 3049,
+    "256x256": 15
+  },
+  "exclusion_reason_counts": {},
+  "quality_flag_counts": {
+    "non_standard_resolution": 15
+  },
+  "per_category": {
+    "meningioma": {
+      "total_slices": 708,
+      "usable_slices": 708,
+      "excluded_slices": 0,
+      "usable_patients": 82
+    },
+    "glioma": {
+      "total_slices": 1426,
+      "usable_slices": 1426,
+      "excluded_slices": 0,
+      "usable_patients": 89
+    },
+    "pituitary": {
+      "total_slices": 930,
+      "usable_slices": 930,
+      "excluded_slices": 0,
+      "usable_patients": 62
+    }
+  },
+  "cv_fold_distribution": {
+    "1": {
+      "meningioma": 112,
+      "glioma": 245,
+      "pituitary": 185
+    },
+    "2": {
+      "meningioma": 167,
+      "glioma": 338,
+      "pituitary": 174
+    },
+    "3": {
+      "meningioma": 139,
+      "pituitary": 202,
+      "glioma": 231
+    },
+    "4": {
+      "meningioma": 124,
+      "glioma": 325,
+      "pituitary": 179
+    },
+    "5": {
+      "meningioma": 166,
+      "pituitary": 190,
+      "glioma": 287
+    }
+  },
+  "alignment_metrics": {
+    "border_iou_min": 0.849057,
+    "border_iou_median": 0.965762,
+    "border_iou_mean": 0.961507,
+    "border_iou_max": 0.987954,
+    "border_iou_untransposed_mean": 0.124957,
+    "mask_coverage_pct_min": 0.0973,
+    "mask_coverage_pct_median": 1.2855,
+    "mask_coverage_pct_mean": 1.6901,
+    "mask_coverage_pct_max": 9.7126
+  }
+}

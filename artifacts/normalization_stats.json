@@ -1,0 +1,19 @@
+{
+  "scheme": "per_slice_robust_then_train_zscore",
+  "target_size": 256,
+  "clip_low_pct": 0.5,
+  "clip_high_pct": 99.5,
+  "n_train_patients": 163,
+  "n_train_slices": 2140,
+  "train_patient_ids_sha256": "60e317dc8028fac7667e5d5b6105855b3ba325af55ceee92d613eea43e62364b",
+  "train_fg_mean": 0.25515662,
+  "train_fg_std": 0.23251926,
+  "train_all_mean": 0.22164499,
+  "train_all_std": 0.23322114,
+  "train_raw_fg_p1": 0.1406,
+  "train_raw_fg_p99": 2892.81,
+  "train_raw_fg_mean": 540.5313,
+  "train_raw_fg_std": 647.1479,
+  "train_raw_all_mean": 469.5393,
+  "train_raw_all_std": 630.1823
+}
