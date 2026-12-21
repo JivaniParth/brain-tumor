@@ -74,8 +74,8 @@ End-to-end M.Tech CSE internship project (BrainyBeam) building a reproducible, l
 │   ├── write_deep_study_report.py               # Deep study markdown report generator
 │   ├── preprocessing_pipeline.py                # Reusable resize, normalize, augment & PyTorch Dataset module
 │   ├── create_splits_and_preprocess.py          # Patient-disjoint 70/15/15 splitter, export & visual grids
-│   ├── verify_audit.py                          # Week 01 pytest verification (5 tests)
-│   └── verify_splits_and_pipeline.py            # Week 02 pytest verification (6 tests)
+│   ├── verify_audit.py                          # Pytest verification (5 tests)
+│   └── verify_splits_and_pipeline.py            # Pytest verification (6 tests)
 ├── .gitignore
 └── README.md
 ```
